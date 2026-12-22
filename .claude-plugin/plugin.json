@@ -1,0 +1,11 @@
+{
+  "name": "founder-mode",
+  "description": "Brian Chesky's founder mode as 12 Claude Code slash commands for audits, hiring, org health, and operating cadence.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Sohaib Thiab"
+  },
+  "homepage": "https://github.com/sohaibt/founder-mode",
+  "repository": "https://github.com/sohaibt/founder-mode",
+  "license": "MIT"
+}
